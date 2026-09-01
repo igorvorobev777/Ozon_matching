@@ -1,0 +1,1 @@
+{"max_len": 448, "base_model": "/kaggle/input/datasets/igorvorobev7892/ecup-matching/e5_general/e5_general", "attr_keys": true, "categories": ["Одежда", "Обувь", "Ювелирные изделия"], "weight": 1.0}
