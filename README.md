@@ -124,7 +124,9 @@ predict — вероятность того, что товары являютс�
 На GPU (NVIDIA H100): ~10-13 минут для полного набора данных
 На CPU: значительно дольше (рекомендуется использовать GPU)
 
-### Структура репозитория
+## 📁 Структура репозитория
+
+```text
 .
 ├── models/                     # Веса кросс-энкодеров (загружаются через download_weights.py)
 │   ├── ce_e5/
@@ -135,11 +137,11 @@ predict — вероятность того, что товары являютс�
 │   ├── matching.py             # Ядро feature engineering и парсинга атрибутов
 │   ├── lgbm_numpy.py           # Кастомный NumPy-инференс для LightGBM
 │   ├── utils.py                # Пайплайн предсказания, sanity checks, логирование
-│   └── attr_priority.py        # Приоритеты атрибутов по категориям
+│   ── attr_priority.py        # Приоритеты атрибутов по категориям
 ├── run.py                      # Точка входа (принимает --items_path, --matches_path, --output_path)
 ├── download_weights.py         # Скрипт для загрузки предобученных весов с Google Drive
 ├── gbdt_features_lgb.txt       # Веса GBDT (только ручные признаки)
 ├── gbdt_lgb.txt                # Веса Stacking GBDT (ручные признаки + CE scores)
 ├── metadata.json               # Конфигурация для проверочной системы соревнования
-├── requirements.txt            # Зависимости Python
+── requirements.txt            # Зависимости Python
 └── README.md                   # Этот файл
